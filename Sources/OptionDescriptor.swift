@@ -662,6 +662,14 @@ struct _Descriptors {
         trueValues: ["true", "enabled"],
         falseValues: ["false", "disabled"]
     )
+    let collapseNestedBraces = OptionDescriptor(
+        argumentName: "collapse-nested-braces",
+        displayName: "Collapse Nested Braces",
+        help: "Collapse consecutive nested closing braces onto one line:",
+        keyPath: \.collapseNestedBraces,
+        trueValues: ["true", "enabled"],
+        falseValues: ["false", "disabled"]
+    )
     let fileHeader = OptionDescriptor(
         argumentName: "header",
         displayName: "Header",

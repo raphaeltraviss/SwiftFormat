@@ -795,6 +795,7 @@ public struct FormatOptions: CustomStringConvertible {
     public var insertBlankLines: Bool
     public var removeBlankLines: Bool
     public var allmanBraces: Bool
+    public var collapseNestedBraces: Bool
     public var fileHeader: FileHeaderMode
     public var ifdefIndent: IndentMode
     public var wrapArguments: WrapMode
@@ -942,6 +943,7 @@ public struct FormatOptions: CustomStringConvertible {
                 insertBlankLines: Bool = true,
                 removeBlankLines: Bool = true,
                 allmanBraces: Bool = false,
+                collapseNestedBraces: Bool = true,
                 fileHeader: FileHeaderMode = .ignore,
                 ifdefIndent: IndentMode = .indent,
                 wrapArguments: WrapMode = .preserve,
@@ -1078,6 +1080,7 @@ public struct FormatOptions: CustomStringConvertible {
         self.insertBlankLines = insertBlankLines
         self.removeBlankLines = removeBlankLines
         self.allmanBraces = allmanBraces
+        self.collapseNestedBraces = collapseNestedBraces
         self.fileHeader = fileHeader
         self.ifdefIndent = ifdefIndent
         self.wrapArguments = wrapArguments

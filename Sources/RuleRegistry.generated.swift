@@ -25,6 +25,7 @@ let ruleRegistry: [String: FormatRule] = [
     "blankLinesBetweenScopes": .blankLinesBetweenScopes,
     "blockComments": .blockComments,
     "braces": .braces,
+    "collapseNestedBraces": .collapseNestedBraces,
     "conditionalAssignment": .conditionalAssignment,
     "consecutiveBlankLines": .consecutiveBlankLines,
     "consecutiveSpaces": .consecutiveSpaces,
